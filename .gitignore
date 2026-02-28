@@ -1,2 +1,8 @@
 second-brain-v2/
 second-brain/
+
+# Backend (separate project)
+backend/
+
+# Node modules
+node_modules/
