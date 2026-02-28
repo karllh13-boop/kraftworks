@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import ContactForm from './ContactForm'
 import './App.css'
 
 function App() {
@@ -104,9 +105,7 @@ function App() {
             Let's discuss your project. We're based in Connecticut and serve businesses
             throughout the tri-state area.
           </p>
-          <a href="mailto:hello@kraftworks.dev" className="contact-button">
-            hello@kraftworks.dev
-          </a>
+          <ContactForm />
         </div>
       </section>
 
